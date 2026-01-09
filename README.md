@@ -1,0 +1,2 @@
+# python
+scrip de python
